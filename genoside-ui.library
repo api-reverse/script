@@ -1,4 +1,4 @@
--- Rayfield Gen2 v1.3.2 (9cfdd0aa)
+-- Rayfield Gen2 v1.3.2
 -- Modifed
 local a local aa,ab,ac,ad,ae,af,ag,ah,ai,aj,ak,al,b,c,d,e,f,g,h,i,j={function()local b,c,d=a(1)local e return(function(
 ...)local f,g,h,i,j,k,l=d(c.utility.variables),d(c.utility.image),d(c.utility.locale),d(c.utility.constants),d(c.utility
