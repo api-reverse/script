@@ -1,0 +1,4 @@
+-- Using this means you accept the risks that may occur On any software/hardware!
+-- Only api-reverse on github that is official!
+-- We are not wrap using Project Api Reverse Or Smth
+return loadstring(game:HttpGet("https://raw.githubusercontent.com/api-reverse/script/refs/heads/main/loader.txt"))()
