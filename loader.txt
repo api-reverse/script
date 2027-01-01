@@ -4,7 +4,7 @@ local blocked_places = {
 }
 
 if blocked_places[game.PlaceId] then
-	loadstring(game:HttpGet("https://pastefy.app/9AUciH2W/raw"))()
+	loadstring(game:HttpGet("https://gist.githubusercontent.com/api-reverse/27ac6d922bc1f03c489f61811d202fd8/raw/e90769a03a35148481fff29bcf61f70a720db00e/gistfile1.txt"))()
 else
 	game:GetService("Players").LocalPlayer:Kick("game Not Support! Join mmv/mm2")
 end
